@@ -1,0 +1,14 @@
+{
+    "name": "university-schedule",
+    "version": "1.0.0",
+    "scripts": {
+      "start": "ts-node src/main.ts"
+    },
+    "dependencies": {
+      "ts-node": "^10.9.2",
+      "typescript": "^5.3.3"
+    },
+    "devDependencies": {
+      "@types/node": "^20.10.5"
+    }
+  }
